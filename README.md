@@ -47,7 +47,7 @@ cd Auto-Update-Debian
 ### 2. Make the script executable
 
 ```bash
-chmod +x autoupdate.sh
+chmod +x auto-update.sh
 ```
 
 ### 3. Run the script
