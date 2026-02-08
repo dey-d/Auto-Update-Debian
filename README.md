@@ -53,7 +53,7 @@ chmod +x autoupdate.sh
 ### 3. Run the script
 
 ```bash
-sudo ./autoupdate.sh
+sudo ./auto-update.sh
 ```
 
 ## Configuration Changes
